@@ -130,7 +130,6 @@ namespace GymManagementSystem.BLL.Services.Classes
                     Note = record.Note
                 };
         }
-
         public async Task<MemberToUpdateViewModel?> GetMemberToUpdateAsync(int memberId, CancellationToken ct = default)
         {
             var member = await _memberRepository.GetByIdAsync(memberId, ct);
@@ -148,7 +147,6 @@ namespace GymManagementSystem.BLL.Services.Classes
                     Photo = member.Photo
                 };
         }
-
         public async Task<bool> UpdateMemberDetailsAsync(int id, MemberToUpdateViewModel model, CancellationToken ct = default)
         {
             var member = await _memberRepository.GetByIdAsync(id, ct);
